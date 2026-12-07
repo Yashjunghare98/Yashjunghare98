@@ -105,14 +105,30 @@ An automated attendance system using real-time face recognition.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yashjunghare98&show_icons=true&hide_border=false&bg_color=E5E3E0&title_color=1C1F24&text_color=3A4150&icon_color=4CAF50&border_color=5B6577&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashjunghare98&layout=compact&bg_color=E5E3E0&title_color=1C1F24&text_color=3A4150&border_color=5B6577&langs_count=6" alt="Top languages"/>
+<img src="https://streak-stats.demolab.com/?user=Yashjunghare98&background=E5E3E0&ring=4CAF50&fire=4CAF50&currStreakLabel=1C1F24&sideLabels=1C1F24&currStreakNum=3A4150&sideNums=3A4150&dates=5B6577&stroke=5B6577&border=5B6577" alt="GitHub streak"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yashjunghare98&background=E5E3E0&ring=4CAF50&fire=4CAF50&currStreakLabel=1C1F24&sideLabels=1C1F24&currStreakNum=3A4150&sideNums=3A4150&dates=5B6577&stroke=5B6577&border=5B6577" alt="GitHub streak"/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashjunghare98&bg_color=E5E3E0&color=3A4150&line=4CAF50&point=1C1F24&area=true&area_color=4CAF50&hide_border=true" alt="Contribution graph"/>
+<a href="https://github.com/Yashjunghare98?tab=followers"><img src="https://img.shields.io/github/followers/Yashjunghare98?style=for-the-badge&logo=github&logoColor=4CAF50&label=Followers&labelColor=1C1F24&color=5B6577" alt="Followers"/></a>
+<a href="https://github.com/Yashjunghare98?tab=repositories"><img src="https://img.shields.io/badge/Focus-Data_Analytics-4CAF50?style=for-the-badge&labelColor=1C1F24" alt="Focus"/></a>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/4CAF50/Yashjunghare98" alt="Contribution chart" width="95%"/>
 
 </div>
+
+### 🧩 Tech Stack Composition
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'pie1':'#4CAF50','pie2':'#5B6577','pie3':'#1C1F24','pie4':'#A5D6A7','pie5':'#9AA3B2','pieTitleTextColor':'#5B6577','pieLegendTextColor':'#5B6577','pieSectionTextColor':'#ffffff'}}}%%
+pie showData
+    title Skills by category (count of tools)
+    "Libraries & Frameworks" : 5
+    "Tools & Technologies" : 5
+    "Programming Languages" : 2
+    "Databases" : 2
+```
 
 ---
 
@@ -149,6 +165,5 @@ An automated attendance system using real-time face recognition.
 
 *Open to internships, collaborations, and data analytics opportunities.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,2&height=100&section=footer" alt="footer"/>
 
 </div>
