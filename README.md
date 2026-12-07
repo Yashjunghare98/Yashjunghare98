@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.png" width="600" height="2500" />
+<img src="./assets/banner.png" width="600" height="3000" />
 
 ### Aspiring Data Analyst · Computer Engineering Undergraduate
 
