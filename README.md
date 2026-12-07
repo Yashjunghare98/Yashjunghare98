@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/banner (1).png" width="200" height="600" />
+<img src="./assets/banner (1).png" width="400" height="2000" />
 
 # Yash Gajanan Junghare
 
