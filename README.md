@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.webp" alt="Yash Junghare" width="170" height="170" style="border-radius:50%; border:4px solid #4CAF50; object-fit:cover;" />
+<img src="./assets/banner.png" alt="Yash Junghare" width="170" height="170" style="border-radius:50%; border:4px solid #4CAF50; object-fit:cover;" />
 
 # Yash Gajanan Junghare
 
