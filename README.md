@@ -2,9 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/banner (1).png" width="400" height="2000" />
-
-# Yash Gajanan Junghare
+<img src="./assets/banner (1).png" width="600" height="2500" />
 
 ### Aspiring Data Analyst · Computer Engineering Undergraduate
 
